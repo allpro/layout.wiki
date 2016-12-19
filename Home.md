@@ -1,6 +1,6 @@
 # Layout Options as of 1.4.3
 
-The layout options documentation is badly out of date, so below is a copy of the current default options. This is copied copied verbatim from the uncompressed source-code, including all comments. Layout uses leading-comma code style internally.
+The Layout options documentation is badly out of date, so below is a copy of the current default options. This is copied verbatim from the uncompressed source-code, including all comments. Note that Layout uses leading-comma code style internally.
 
 ```javascript
 // DEFAULT OPTIONS
